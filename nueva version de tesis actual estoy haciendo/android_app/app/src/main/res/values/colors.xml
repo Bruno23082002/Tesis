@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fondo principal (azul noche) -->
+    <color name="bg_main">#1E2A3A</color>
+    <color name="bg_card">#253447</color>
+    <color name="bg_card2">#2E4060</color>
+    <color name="bg_sidebar">#162032</color>
+
+    <!-- Texto -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A8C0D8</color>
+    <color name="text_muted">#6B8DA8</color>
+
+    <!-- Acentos -->
+    <color name="accent_blue">#3B82F6</color>
+    <color name="accent_green">#22C55E</color>
+    <color name="accent_yellow">#F59E0B</color>
+    <color name="accent_red">#EF4444</color>
+    <color name="accent_cyan">#06B6D4</color>
+
+    <!-- Bordes -->
+    <color name="border">#3A5270</color>
+    <color name="input_bg">#1A2A3A</color>
+
+    <!-- Navegacion bottom -->
+    <color name="nav_selected">#3B82F6</color>
+    <color name="nav_unselected">#6B8DA8</color>
+
+    <!-- Material theme -->
+    <color name="colorPrimary">#1E40AF</color>
+    <color name="colorPrimaryDark">#162032</color>
+    <color name="colorAccent">#3B82F6</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

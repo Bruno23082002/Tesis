@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">UNG Pasantías</string>
+    <string name="nav_dashboard">Inicio</string>
+    <string name="nav_historial">Historial</string>
+    <string name="nav_qr">Escanear QR</string>
+    <string name="nav_perfil">Perfil</string>
+</resources>

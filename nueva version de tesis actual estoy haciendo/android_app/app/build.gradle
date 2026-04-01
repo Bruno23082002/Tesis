@@ -1,0 +1,72 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'py.edu.nihongakko.pasantias'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "py.edu.nihongakko.pasantias"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+dependencies {
+    // Android core
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0'
+    implementation 'androidx.core:core:1.12.0'
+
+    // Navigation Component
+    implementation 'androidx.navigation:navigation-fragment:2.7.5'
+    implementation 'androidx.navigation:navigation-ui:2.7.5'
+
+    // Room (SQLite local para offline)
+    implementation 'androidx.room:room-runtime:2.6.1'
+    annotationProcessor 'androidx.room:room-compiler:2.6.1'
+
+    // ViewModel + LiveData
+    implementation 'androidx.lifecycle:lifecycle-viewmodel:2.7.0'
+    implementation 'androidx.lifecycle:lifecycle-livedata:2.7.0'
+
+    // Retrofit (HTTP para API REST)
+    implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.9.0'
+
+    // OkHttp (logging)
+    implementation 'com.squareup.okhttp3:logging-interceptor:4.12.0'
+
+    // ZXing (lectura QR con cámara)
+    implementation 'com.journeyapps:zxing-android-embedded:4.3.0'
+
+    // SharedPreferences - version estable
+    implementation 'androidx.security:security-crypto:1.0.0'
+
+    // CircleImageView para avatar de perfil
+    implementation 'de.hdodenhof:circleimageview:3.1.0'
+
+    // MPAndroidChart para grafico de progreso
+    implementation 'com.github.PhilJay:MPAndroidChart:v3.1.0'
+}
